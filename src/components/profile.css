@@ -735,7 +735,8 @@ html.theme-dark .badgeContainer_CTWncy path {
 					padding-bottom: unset;
 				}
 			}
-			.container_M2WrKU:has(> ul > li:empty) {
+			.container_M2WrKU:has(> ul > li:empty),
+			.container_M2WrKU:has(> ul > li > section) {
 				display: none;
 			}
 			.buttons_0VkShF {
@@ -892,7 +893,8 @@ html.theme-dark .badgeContainer_CTWncy path {
 			display: none;
 		}
 		.profileFrameContainer_v8co33 {
-			img {
+			img,
+			[role="img"] {
 				display: none;
 			}
 			&:before {
